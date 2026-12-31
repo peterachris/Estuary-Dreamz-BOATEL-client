@@ -1,3 +1,4 @@
+import { bookingCall, bookingPhone, bookingWhatsApp, seasonalRates } from "../booking";
 const ContactSection = () => {
   return (
     <section className="mt-12" id="contact">
@@ -15,10 +16,8 @@ const ContactSection = () => {
           <div className="text-center">
             <h2 className="text-2xl md:text-3xl font-extrabold text-slate-900">Contact Us</h2>
             <p className="text-slate-900 mt-2 max-w-3xl mx-auto text-sm sm:text-base md:text-md leading-relaxed">
-              We’d love to hear from you! Reach out to us for bookings,
-              inquiries, or any special requests. Our team is dedicated to
-              providing you with the best possible experience at Estuary Dreamz
-              BOATEL.
+              Rates vary by season and range from {seasonalRates} per night.
+              Call or WhatsApp us for bookings and the exact rate for your dates.
             </p>
           </div>
 
@@ -28,17 +27,9 @@ const ContactSection = () => {
             <div className="flex flex-col gap-5 bg-white/10 backdrop-blur rounded-2xl px-6 sm:px-8 py-8 sm:py-10 ring-1 ring-white/20 shadow-lg">
               <div className="space-y-3 text-base sm:text-lg leading-relaxed">
                 <div className="text-slate-900">
-                  <b>Phone:</b>{" "}
-                  <a href="tel:9047047567" >
-                    +91 90470 47567
-                  </a>{" "}
-                  /{" "}
-                  <a href="tel:9047856736" >
-                    +91 90478 56736
-                  </a>{" "}
-                  /{" "}
-                  <a href="tel:04132975667" >
-                    0413 2975667
+                  <b>Bookings and pricing:</b>{" "}
+                  <a href={bookingCall} className="font-semibold underline">
+                    {bookingPhone}
                   </a>
                 </div>
 
@@ -68,13 +59,13 @@ const ContactSection = () => {
               {/* Action Buttons */}
               <div className="flex flex-wrap gap-3 pt-3 justify-center">
                 <a
-                  href="tel:9047047567"
+                  href={bookingCall}
                   className="bg-white text-slate-900 font-semibold px-5 py-2 rounded-xl hover:bg-indigo-50 transition-colors shadow w-full sm:w-auto text-center"
                 >
                   Call Now
                 </a>
                 <a
-                  href="https://wa.me/919047047567"
+                  href={bookingWhatsApp}
                   target="_blank"
                   rel="noreferrer"
                   className="bg-slate-800 text-white font-semibold px-5 py-2 rounded-xl hover:bg-slate-800 transition-colors shadow w-full sm:w-auto text-center"
