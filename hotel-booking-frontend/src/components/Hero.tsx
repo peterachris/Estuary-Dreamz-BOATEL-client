@@ -1,5 +1,4 @@
 import { bookingCall, bookingPhone, seasonalRates } from "../booking";
-import { Search, Calendar, Users } from "lucide-react";
 import destiny from "../../public/Destiny DreamZ Villa.png";
 
 const Hero = () => {
