@@ -1,3 +1,4 @@
+import { bookingCall, bookingPhone, seasonalRates } from "../booking";
 import { Search, Calendar, Users } from "lucide-react";
 import destiny from "../../public/Destiny DreamZ Villa.png";
 
@@ -47,8 +48,17 @@ const Hero = () => {
               Welcome to Estuary Dreamz BOATEL
             </h1>
             <span className="text-2xl md:text-4xl block italic text-[#F8F3D9] my-6">
-              Puducherry's Unique Water-front Boatel. Book Now!
+              Puducherry’s Unique Waterfront Boatel
             </span>
+            <div className="inline-block rounded-2xl bg-white/95 px-5 py-4 text-slate-900 shadow-md">
+              <p className="text-lg font-semibold sm:text-xl">
+                Seasonal rates · <span className="whitespace-nowrap">{seasonalRates} per night</span>
+              </p>
+              <p className="mt-1 text-sm sm:text-base">
+                For bookings and more details, call{" "}
+                <a className="font-bold underline underline-offset-4" href={bookingCall}>{bookingPhone}</a>.
+              </p>
+            </div>
           </div>
 
 
