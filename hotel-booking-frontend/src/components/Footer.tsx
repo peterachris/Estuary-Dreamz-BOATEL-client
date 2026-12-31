@@ -1,3 +1,4 @@
+import { bookingCall, bookingPhone } from "../booking";
 import {
   Mail,
   Phone,
@@ -33,8 +34,6 @@ const Footer = () => {
               Near Eden Beach<br />
               via Pondy-Cuddalore Road.<br />
               C/o. Dr. Darshan Savery<br />
-              Ph: 9047047567 / 9047856736<br />
-              Landline: 0413 2975667<br />
               Waterfront luxury stay, unique boatel experience.
             </p> */}
             <div className="flex space-x-4">
@@ -169,7 +168,9 @@ const Footer = () => {
               </div>
               <div className="flex items-center space-x-3">
                 <Phone className="w-5 h-5 text-[#ECF4E8]" />
-                <span className="text-slate-800">9047047567 / 9047856736 / 0413-2975667</span>
+                <a className="text-slate-800 underline" href={bookingCall}>
+                  Bookings and pricing · {bookingPhone}
+                </a>
               </div>
               {/* <div className="flex items-center space-x-3">
                 <Phone className="w-5 h-5 text-primary-300" />
